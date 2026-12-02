@@ -1,0 +1,8 @@
+{
+  "name": "AUREX PRO — MT5 MetaApi Scalp Desk",
+  "short_name": "AUREX PRO",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05080f",
+  "theme_color": "#05080f"
+}
